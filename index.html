@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#61401b",
+              "surface-dim": "#dbdad5",
+              "on-error": "#ffffff",
+              "surface-bright": "#fbf9f4",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#f0eee9",
+              "inverse-primary": "#c0c9c0",
+              "inverse-surface": "#30312e",
+              "inverse-on-surface": "#f2f1ec",
+              "secondary": "#7c5730",
+              "on-primary-container": "#969f97",
+              "outline-variant": "#c4c7c2",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#8ca28d",
+              "on-surface": "#1b1c19",
+              "surface-container-high": "#eae8e3",
+              "on-background": "#1b1c19",
+              "on-primary-fixed": "#161d18",
+              "primary-container": "#2e3630",
+              "surface": "#fbf9f4",
+              "primary-fixed-dim": "#c0c9c0",
+              "on-tertiary-fixed-variant": "#384b3b",
+              "surface-container-highest": "#e4e2dd",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#0d1f12",
+              "on-secondary-fixed": "#2c1600",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#102314",
+              "on-secondary-container": "#79542d",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#253829",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#d1e9d2",
+              "primary": "#19211b",
+              "primary-fixed": "#dce5dc",
+              "outline": "#747874",
+              "secondary-fixed-dim": "#eebd8e",
+              "tertiary-fixed-dim": "#b6ccb7",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#ffdcbd",
+              "surface-tint": "#58605a",
+              "surface-variant": "#e4e2dd",
+              "surface-container-low": "#f5f3ee",
+              "on-surface-variant": "#444844",
+              "on-primary-fixed-variant": "#414942",
+              "background": "#fbf9f4",
+              "secondary-container": "#fdcb9b"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 20px 40px rgba(27, 28, 25, 0.06);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f4]/70 dark:bg-[#19211b]/70 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#19211b] dark:text-[#fbf9f4] tracking-tighter">
+                Smithfield Industrial
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-noto-serif font-bold uppercase tracking-tight text-[#19211b]/60 dark:text-[#fbf9f4]/60 hover:text-[#19211b] dark:hover:text-[#fbf9f4] transition-colors" href="#story">Our Story</a>
+<a class="font-noto-serif font-bold uppercase tracking-tight text-[#19211b]/60 dark:text-[#fbf9f4]/60 hover:text-[#19211b] dark:hover:text-[#fbf9f4] transition-colors" href="#menu">Menu</a>
+<a class="font-noto-serif font-bold uppercase tracking-tight text-[#19211b]/60 dark:text-[#fbf9f4]/60 hover:text-[#19211b] dark:hover:text-[#fbf9f4] transition-colors" href="#find-us">Find Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl font-label font-bold uppercase tracking-wider text-sm hover:opacity-80 transition-opacity duration-300 active:scale-95 duration-200 ease-in-out">
+                Order Now
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center overflow-hidden bg-primary pt-20">
+<div class="absolute inset-0 z-0">
+<img alt="Industrial Espresso Machine" class="w-full h-full object-cover opacity-60" data-alt="Close up of a professional espresso machine in a dimly lit industrial space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASpztWDj_3cy5hnSb_OAg2S2N9QLUFiMJq1zrzQCirFe3VlkloClgZ2-x5E401NV0CIUzCnEuHdJpVNI4Y5dQoPc9iX_qXzezNDgk6zLDSpgsK4LRUiIQiw7gcAAdN_xM3EFJIpaNcpaf6nk8oHfiqkFBhFZDcXseEqWLHzxF6lV1rOOnrRu12vWZQ3Nt4h40SngHyLFztFWA-FuQZM3dNQNdy1Z3AO4K7acvtVJOYDFdhaf4qH828jPoAWZYjCbygp417VDP5790"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+<div class="max-w-2xl">
+<span class="inline-block py-1 px-3 bg-secondary-container text-on-secondary-container font-label text-xs font-bold tracking-widest uppercase rounded-sm mb-6">
+                        Dublin 7 • Est. 2024
+                    </span>
+<h1 class="font-headline text-6xl md:text-8xl font-black text-on-primary tracking-tighter leading-none mb-8">
+                        Smithfield <br/> Industrial
+                    </h1>
+<p class="font-headline text-xl md:text-2xl text-on-primary/80 italic max-w-lg mb-12">
+                        Artisanal Coffee &amp; Pastries in the Heart of Smithfield.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-label font-bold uppercase tracking-widest hover:opacity-90 transition-opacity">
+                            View Today's Roast
+                        </button>
+<button class="border border-on-primary/20 text-on-primary px-8 py-4 rounded-xl font-label font-bold uppercase tracking-widest backdrop-blur-sm hover:bg-on-primary/10 transition-colors">
+                            Visit The Roastery
+                        </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 right-10 hidden lg:block">
+<div class="flex items-center gap-4 text-on-primary/40">
+<span class="font-label text-xs uppercase tracking-[0.3em] vertical-rl">Scroll to explore</span>
+<div class="w-px h-24 bg-on-primary/20"></div>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 md:py-48 bg-surface" id="story">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 relative">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl">
+<img alt="Coffee Roasting Process" class="w-full h-full object-cover" data-alt="Artisanal coffee roaster working with raw beans in a warehouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDHaHrfFwYVUCs7-3yRA7BmGH73Kp21tZac9bcZrhplutsaIffMHybR2jxqRyRPOAml7URHpHbH-6c-AIVgd67Fht1GXh1OKjqNsCWS-oSC6O1ogJptFYFfTwJ0hFw-XVhMdxEKmlSWxbwdx-gdFTjMeCBaCF7RPERzofoJRsH1X749lk9LgW518joiN5yqPxAOGWtSbyMDFMKbhREq236ujM5eB2sE6ORFjZbycEl0ILPz7RSNan0XMDXM7K-bh1R3PYuQXp7kmg"/>
+</div>
+<div class="absolute -bottom-12 -right-6 md:-right-12 p-8 bg-surface-container-highest editorial-shadow rounded-xl max-w-xs hidden sm:block">
+<p class="font-headline text-lg leading-relaxed text-primary">
+                                "The grit of Dublin 7 meets the precision of the third-wave."
+                            </p>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col justify-center">
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-primary mb-8 tracking-tight">
+                            The Urban <br/> Alchemists
+                        </h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+<p>
+                                Born in a converted ironworks, Smithfield Industrial is more than a cafe. We are a digital sanctuary for the modern craftsperson. 
+                            </p>
+<p>
+                                We source exclusively through direct-trade relationships, roasting in small batches every Tuesday and Friday to ensure the aromatic profile of every bean is honored.
+                            </p>
+</div>
+<div class="mt-12">
+<a class="text-primary font-bold border-b-2 border-secondary pb-1 hover:border-primary transition-colors inline-flex items-center gap-2" href="#">
+                                Read our full journey
+                                <span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Bento Grid Style) -->
+<section class="py-24 bg-surface-container-low" id="menu">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20 text-center">
+<span class="text-secondary font-headline text-lg italic mb-2 block">Curated Selection</span>
+<h2 class="font-headline text-5xl font-bold text-primary tracking-tighter">The Daily Batch</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Feature Item -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest p-8 rounded-xl editorial-shadow flex flex-col justify-between group">
+<div>
+<div class="flex justify-between items-start mb-12">
+<span class="bg-tertiary-container text-on-tertiary-fixed px-3 py-1 text-xs font-bold rounded-full uppercase tracking-widest">Seasonal Single Origin</span>
+<span class="font-headline text-2xl font-bold">€4.50</span>
+</div>
+<h3 class="font-headline text-4xl font-bold mb-4">Ethiopia Guji</h3>
+<p class="text-on-surface-variant max-w-xs mb-8">Notes of bergamot, jasmine, and wild honey. Light roast, perfect for V60.</p>
+</div>
+<div class="relative overflow-hidden rounded-lg aspect-video">
+<img alt="Pour over coffee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Pour over coffee being brewed into a glass carafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzE3iz5Ba2NCh5ktStAeHIP-fyLhmGDWdIA9PB785KThrvdwtQmrmpOBBuNrRo4_fTmxW5kze9_wn0VTJw2zTvjw1ubNx-H_RC7sHmBbUqaasNfMwBF6jHsC8giZ6kysv-LL56ezsxY82ioababoMkBcn6dBTeO1QjugOtvRCtqExAepenT_BXWukiyRmcJFJYHCmcfc4rHSSfQRzzKBnd3uqR3RiZHthUTsGlQJ8ilHUUFX9PC_xYgDjQzBCa8juhgLdupBK5f00"/>
+</div>
+</div>
+<!-- Pastry 1 -->
+<div class="bg-surface-container-highest p-6 rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-xl font-bold">Pistachio Croissant</h3>
+<span class="text-secondary font-bold">€3.80</span>
+</div>
+<div class="h-32 bg-surface-container-low rounded-lg overflow-hidden mb-4">
+<img alt="Croissant" class="w-full h-full object-cover" data-alt="Flaky buttery croissant with green pistachio glaze" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU3kH4SY_BZR4ECO6YwULY_EXc02OS22oWVVS_Ik_NvX4nYTTrgUTBKy3XJyEeLa9ocDKdEHdgQr6JwijiQfBqTkENAppkjjVG9mMlqYm9L4wqf0rrGz9d7Jzvw3cTWAIfN_KKLoPo7RSrciaJHRxnsI3aGouH_3WTJIxGRfvHKVe2axguC3cqamQsJ1jYvKdYcqOzh1_DxIBcB7B1iEs4JOmBMJcL4p34Se9j9NqmcxCDz61lGmg15fL4QMjmcXOrW-jNSuo1pt4"/>
+</div>
+<p class="text-sm text-on-surface-variant">Twice-baked with handmade frangipane.</p>
+</div>
+<!-- Coffee 2 -->
+<div class="bg-primary text-on-primary p-6 rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-xl font-bold text-on-primary">Industrial White</h3>
+<span class="text-secondary-fixed-dim font-bold">€4.20</span>
+</div>
+<div class="h-32 bg-primary-container rounded-lg overflow-hidden mb-4 opacity-80">
+<img alt="Flat White" class="w-full h-full object-cover" data-alt="Perfectly poured flat white with latte art in a dark ceramic cup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlX5GWe4OMDHVX3Dt17Y5E3B9iWRtYms-qv_cXD14UIL2d4HlkLBBVmg-eMJZ2lN69RgMvb_ax4LYdB8UoPxr_q2QIo-XeGpBDuBiwC8V3FmE4fVtoGYkcT5NFMRNLoSPgQw9XmxmDKLCfg2FlNvVoWzlwhmEDZcOJYI0DZw9_yOIgUwOuWenCkZxt-7DRNUgezRQGof0SmS47WynvcvJfIB38jnFLfimc4DVDh6aQz0QV29uRRqwf-DLTDabf9dozxNPz9_kEAoU"/>
+</div>
+<p class="text-sm text-on-primary-container">Our signature double-shot flat white with oat milk.</p>
+</div>
+<!-- Pastry 2 -->
+<div class="bg-surface-container-highest p-6 rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-xl font-bold">Guinness Cake</h3>
+<span class="text-secondary font-bold">€5.50</span>
+</div>
+<div class="h-32 bg-surface-container-low rounded-lg overflow-hidden mb-4">
+<img alt="Chocolate cake" class="w-full h-full object-cover" data-alt="Rich dark chocolate cake with white cream cheese frosting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuRGJxWdUbQgJBRB8FIy5TQQKLJbU3qqXVRTIMBOzA_QxYpS-ua7JpXjA-R0AKwP3x9xC4pwkXx9jtPZJVI4nAupGJAeeF9a9ADqJqMK7hwfAzvLCeC45L0IBwlCoAraY4zAH0NYXk--jWK3lHmJMWpTZBK2PB0P6ASAuYCxiz3sRgir1FlUv7ty6MnM4IaZVgyC7lwWk6WJfOv6uyuB3XeubjYjNvHGFIqyWvmGqQx6o2d5Y0bD3MZ8OZsIsDU5ozsRIvYIg9BF8"/>
+</div>
+<p class="text-sm text-on-surface-variant">A Dublin staple. Rich chocolate and cream cheese.</p>
+</div>
+<!-- Custom Card -->
+<div class="bg-secondary-container p-6 rounded-xl flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl mb-4">restaurant_menu</span>
+<h3 class="font-headline text-2xl font-bold text-on-secondary-container mb-2">Full Menu</h3>
+<p class="text-on-secondary-container/70 text-sm mb-6">Explore our seasonal lunch offerings and weekend brunch specials.</p>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-xl text-sm font-bold uppercase tracking-wider">Download PDF</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-24 bg-surface" id="find-us">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-0 overflow-hidden rounded-3xl editorial-shadow">
+<div class="lg:col-span-4 bg-primary p-12 text-on-primary flex flex-col justify-between">
+<div>
+<h2 class="font-headline text-4xl font-bold mb-8">Find Us</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">location_on</span>
+<div>
+<p class="font-bold">The Ironworks, Block D</p>
+<p class="text-on-primary-container">Smithfield, Dublin 7</p>
+<p class="text-on-primary-container">D07 X82W</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">schedule</span>
+<div>
+<p class="font-bold">Mon - Fri: 07:30 - 17:00</p>
+<p class="font-bold">Sat - Sun: 09:00 - 18:00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<p class="font-label text-xs uppercase tracking-widest text-on-primary-container mb-4">Follow the Roastery</p>
+<div class="flex gap-6">
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">Instagram</a>
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">TikTok</a>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 h-[400px] lg:h-auto min-h-[400px] relative grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Dublin Map Area" class="w-full h-full object-cover" data-alt="Artistic aerial shot of an urban industrial district in Dublin" data-location="Dublin, Ireland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6AK17Twj4F7DK2Tpaxcp3bpApthN5V3jfbw94RrAi_WMSWJkS4vjem3AmzIENQ9vpKX1fB0Hx92DFQfD4DEAlozTAD6wkhICYlVEoV46zglwTmO32X-S_4zdzTJXA91LxQf8BqTQyE5eVVSVbZQITYniZ0_pQ-rbV6lwvtQFaNrbnebZyzOgp93fjTXIF2b-3qC2KTuc1EKoBZ6IL6KpanOeQScdpH_2keYSe-Db8G--HwIPpBb1p8EJN6L1MLGyBc9YIGOuTdic"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-on-secondary shadow-lg">
+<span class="material-symbols-outlined">local_cafe</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f5f3ee] dark:bg-[#121814] w-full rounded-none">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<div class="text-lg font-bold text-[#19211b] dark:text-[#fbf9f4] mb-2">
+                    Smithfield Industrial
+                </div>
+<p class="font-manrope text-sm tracking-wide text-[#19211b]/50 dark:text-[#fbf9f4]/40 text-center md:text-left">
+                    © 2024 Smithfield Industrial Coffee Roasters. Dublin 7.
+                </p>
+</div>
+<div class="flex gap-8">
+<a class="font-manrope text-sm tracking-wide text-[#19211b]/50 dark:text-[#fbf9f4]/40 hover:text-[#c28e5e] transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-manrope text-sm tracking-wide text-[#19211b]/50 dark:text-[#fbf9f4]/40 hover:text-[#c28e5e] transition-colors duration-200" href="#">Sustainability</a>
+<a class="font-manrope text-sm tracking-wide text-[#19211b]/50 dark:text-[#fbf9f4]/40 hover:text-[#c28e5e] transition-colors duration-200" href="#">Careers</a>
+</div>
+</div>
+</footer>
+</body></html>
